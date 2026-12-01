@@ -18,6 +18,7 @@
 		185A951A4837DA9ADA4E88C5 /* ArtistIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62019983B0DDC039A7D29C7B /* ArtistIdentity.swift */; };
 		1A75B9859CF696628652F514 /* ProceduralGlyphs.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30F873D57B95EF9907F0299 /* ProceduralGlyphs.swift */; };
 		1ADC2CE738A5D6A18525D8A9 /* ListeningOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B27E2CD27C8967B926F0E6EF /* ListeningOverlay.swift */; };
+		1D03B2DB6FA31EB79D652C2B /* Caveat-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 609446A4CBAFC388BD479931 /* Caveat-OFL.txt */; };
 		1E6C61D0FCFE8D201936E687 /* Arvo-Notices.txt in Resources */ = {isa = PBXBuildFile; fileRef = 54A1A27C4AC1F4087C29EA9B /* Arvo-Notices.txt */; };
 		1F2ACBC1D637064CB8DE07A1 /* Cabin-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 70A4B59FE3F7019018811A5D /* Cabin-OFL.txt */; };
 		2202B58F4D29948AE58784D7 /* BlockList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 224A2F3714BBB974629234B8 /* BlockList.swift */; };
@@ -135,6 +136,7 @@
 		5D9B57845E6DE11D58E5E016 /* DebugTrace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugTrace.swift; sourceTree = "<group>"; };
 		5F08E71CC3D9E430A559F89D /* TasteList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasteList.swift; sourceTree = "<group>"; };
 		60676D370F38AB39D8E7C563 /* DetailBackdrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailBackdrop.swift; sourceTree = "<group>"; };
+		609446A4CBAFC388BD479931 /* Caveat-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Caveat-OFL.txt"; sourceTree = "<group>"; };
 		62019983B0DDC039A7D29C7B /* ArtistIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtistIdentity.swift; sourceTree = "<group>"; };
 		670B5F2CC6042A9ADA07E1BF /* MixHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixHistory.swift; sourceTree = "<group>"; };
 		6AAB4BE2CDDEDCFE21FC74E4 /* Deck.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Deck.metal; sourceTree = "<group>"; };
@@ -226,6 +228,7 @@
 			children = (
 				2F7DA1A1FCEBE5D9FAFE6040 /* Arvo */,
 				A92610196A023079FB4ECF77 /* Cabin */,
+				45BD1D7DF4B43A874E70D8A6 /* Caveat */,
 			);
 			path = Licenses;
 			sourceTree = "<group>";
@@ -245,6 +248,14 @@
 				8A05C9BED4CBBDAEE807A757 /* Arvo-OFL.txt */,
 			);
 			path = Arvo;
+			sourceTree = "<group>";
+		};
+		45BD1D7DF4B43A874E70D8A6 /* Caveat */ = {
+			isa = PBXGroup;
+			children = (
+				609446A4CBAFC388BD479931 /* Caveat-OFL.txt */,
+			);
+			path = Caveat;
 			sourceTree = "<group>";
 		};
 		4F4456A0EC39DA74D685646C /* Notebook */ = {
@@ -483,6 +494,7 @@
 				C698292A6D50BE87E00D8C98 /* Cabin-Regular.otf in Resources */,
 				E87DFD8519B03A64A28492FB /* Cabin-SemiBold.otf in Resources */,
 				3D2C73D36244CFC0F63DB482 /* Caveat-Bold.ttf in Resources */,
+				1D03B2DB6FA31EB79D652C2B /* Caveat-OFL.txt in Resources */,
 				6427730A277E213904D35B23 /* MixtapePrint.xcassets in Resources */,
 				B5300FF41BB65260191E9FA7 /* NotebookReview.xcassets in Resources */,
 				0BE2EDD8D132B33A4DC66FB3 /* Skins.xcassets in Resources */,
