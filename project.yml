@@ -1,0 +1,68 @@
+name: MixtapeBuilder
+options:
+  bundleIdPrefix: com.jason
+  deploymentTarget:
+    iOS: "27.0"
+  minimumXcodeGenVersion: "2.40.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+targets:
+  MixtapeBuilder:
+    type: application
+    platform: iOS
+    sources:
+      - MixtapeBuilder
+    entitlements:
+      path: MixtapeBuilder/MixtapeBuilder.entitlements
+      properties:
+        com.apple.developer.private-cloud-compute: true
+        com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)$(CFBundleIdentifier)
+    info:
+      path: MixtapeBuilder/Info.plist
+      properties:
+        CFBundleDisplayName: Mixtape
+        CFBundleName: Mixtape
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.music
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        CADisableMinimumFrameDurationOnPhone: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        # iPad and Mac windows resize freely; the deck switches to two columns.
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppleMusicUsageDescription: Mixtape searches Apple Music, reads your ratings and play history, and creates playlists in your library.
+        NSMicrophoneUsageDescription: Mixtape listens for what you want to hear.
+        NSSpeechRecognitionUsageDescription: Mixtape turns your voice into a playlist request.
+        UIAppFonts:
+          - Caveat-Bold.ttf
+          - Arvo-Bold.ttf
+          - Cabin-Regular.otf
+          - Cabin-SemiBold.otf
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jason.mixtapebuilder
+        MARKETING_VERSION: "1.3"
+        CURRENT_PROJECT_VERSION: "9"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        DEVELOPMENT_TEAM: 936M69ZLDQ
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        # PCC_ENTITLED compiles in PrivateCloudComputeLanguageModel; requires the
+        # private-cloud-compute entitlement below or the app crashes on first use.
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) PCC_ENTITLED"
+    configs:
+      Debug:
+        SWIFT_OPTIMIZATION_LEVEL: -Onone
+      Release:
+        SWIFT_OPTIMIZATION_LEVEL: -O

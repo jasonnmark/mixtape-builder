@@ -1,0 +1,3 @@
+Copyright (c) 2010 by Anton Koovit.
+SIL openfont License 1.1
+http://www.korkork.com/license/arvo/
